@@ -1,5 +1,6 @@
 # Temperature-Based Automatic LED Control Using ESP32
 
+
 ## Project Overview
 This project is designed to monitor temperature using an ESP32 microcontroller and a DHT22 temperature sensor. An LED is automatically controlled based on the measured temperature.
 
@@ -51,10 +52,11 @@ The sensor readings and automatic LED control were successfully verified using t
 See `sketch.ino` in this repository.
 
 ## Wokwi Simulation
-[View Wokwi Project](PASTE_YOUR_WOKWI_LINK_HERE)
+
+https://wokwi.com/projects/482762628690381825
 
 ## Author
-Pradeep Raj W.
+Priyadharshini S 
 
 ## Project Type
 UpStartInterns – Task 01: Sensor and Actuator
